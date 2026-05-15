@@ -1,0 +1,11 @@
+flask
+flask-cors
+tensorflow
+numpy
+opencv-python-headless
+pillow
+scikit-image
+lime
+gunicorn
+werkzeug
+mysql-connector-python

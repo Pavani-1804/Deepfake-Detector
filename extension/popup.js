@@ -6,23 +6,11 @@ const resetBtn = document.getElementById("resetBtn");
 const closeBtn = document.getElementById("closeBtn");
 
 let imageBlob = null;
-
-
-/* ========================= */
-/* CLOSE EXTENSION */
-/* ========================= */
-
 if(closeBtn){
     closeBtn.addEventListener("click", () => {
         window.close();
     });
 }
-
-
-/* ========================= */
-/* LOAD IMAGE FROM RIGHT CLICK */
-/* ========================= */
-
 chrome.storage.local.get("imageUrl", async (data) => {
 
     if(data.imageUrl){
@@ -43,12 +31,6 @@ chrome.storage.local.get("imageUrl", async (data) => {
     }
 
 });
-
-
-/* ========================= */
-/* UPLOAD IMAGE FROM COMPUTER */
-/* ========================= */
-
 if(fileInput){
 
     fileInput.addEventListener("change", () => {
@@ -67,12 +49,6 @@ if(fileInput){
     });
 
 }
-
-
-/* ========================= */
-/* CHECK IMAGE */
-/* ========================= */
-
 checkBtn.addEventListener("click", async () => {
 
     if(!imageBlob){
@@ -114,12 +90,6 @@ checkBtn.addEventListener("click", async () => {
     checkBtn.disabled = false;
 
 });
-
-
-/* ========================= */
-/* RESET */
-/* ========================= */
-
 resetBtn.addEventListener("click", () => {
 
     preview.src = "";
